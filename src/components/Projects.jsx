@@ -38,7 +38,7 @@ export function Projects() {
           ))}
         </ul>
         <a
-          href="https://github.com/hamzas4011?tab=repositories"
+          href="https://github.com/hamzas4011"
           target="_blank"
           rel="noopener noreferrer"
           className="projects-more-link"
