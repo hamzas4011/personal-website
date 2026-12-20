@@ -106,6 +106,21 @@
   color: white;
 }
 
+.projects-more-link {
+  display: inline-block;
+  margin-top: 30px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.projects-more-link:hover,
+.projects-more-link:focus-visible {
+  color: #005f8f;
+  text-decoration: underline;
+}
+
 @media (max-width: 768px) {
   .projects-content {
     width: 95%;

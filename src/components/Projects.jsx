@@ -8,7 +8,7 @@ export function Projects() {
       <div className="projects-content">
         <h2>Projects</h2>
         <ul className="projects-list">
-          {projects.slice(0, 8).map((project) => (
+          {projects.slice(0, 6).map((project) => (
             <li key={project.name} className="project-card">
               <h3>{project.name}</h3>
               <p>{project.description}</p>
@@ -37,6 +37,15 @@ export function Projects() {
             </li>
           ))}
         </ul>
+        <a
+          href="https://github.com/hamzas4011?tab=repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="projects-more-link"
+          aria-label="See more projects on GitHub (opens in new tab)"
+        >
+          See more projects on GitHub →
+        </a>
       </div>
 
       <a href="#contact" className="scroll-down" aria-label="Scroll to Contact section">
