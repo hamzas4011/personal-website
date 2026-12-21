@@ -19,7 +19,7 @@ const projects = [
   },
   {
     name: "AI Detective",
-    description: "Murder mystery game where you question suspects played live by AI and accuse the killer. Built with React, TypeScript, and the Claude API with streaming responses.",
+    description: "Murder mystery game where you question suspects played live by AI and accuse the killer. Built with React, TypeScript, and the Claude API.",
     liveLink: "https://ai-detective-game-rho.vercel.app/",
     githubLink: "https://github.com/hamzas4011/ai-detective-game",
   },
