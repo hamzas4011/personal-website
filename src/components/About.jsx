@@ -1,5 +1,13 @@
 import "../styles/About.css";
-import { FaLaptopCode, FaGamepad, FaHiking, FaBook, FaChevronDown } from "react-icons/fa";
+import { FaGraduationCap, FaUniversalAccess, FaRobot, FaChevronDown } from "react-icons/fa";
+import { VscAzure } from "react-icons/vsc";
+
+const highlights = [
+  { label: "Master's degree, OsloMet", Icon: FaGraduationCap, className: "degree" },
+  { label: "Azure AI Fundamentals certified", Icon: VscAzure, className: "azure" },
+  { label: "Universal design", Icon: FaUniversalAccess, className: "access" },
+  { label: "AI agents & features", Icon: FaRobot, className: "ai" },
+];
 
 export function About() {
   return (
@@ -7,33 +15,28 @@ export function About() {
       <div className="about-box">
         <h2>About</h2>
         <p>
-          I&apos;m a Full-Stack Developer with a Master&apos;s in Applied Computer and IT.
-          I love building applications that make technology more inclusive and user-friendly.
+          I&apos;m a full-stack developer in Oslo with a Master&apos;s in Applied Computer and
+          Information Technology from OsloMet, specialising in universal design. I build web
+          applications with TypeScript, React, C# and .NET, and I care about making them
+          accessible and easy to use.
         </p>
         <p>
-          Outside of coding, I enjoy reading, playing video games, and hiking in nature to recharge.
+          Lately I&apos;ve focused on AI, building agents and AI-powered features into my own
+          apps. I&apos;ve also completed Glasspaper Academy&apos;s programme in cloud, AI and the
+          Microsoft stack, and earned the Azure AI Fundamentals (AI-901) certification.
         </p>
+        <p>Outside of coding, I enjoy reading, gaming and hiking.</p>
         <ul className="about-icons">
-          <li className="about-item">
-            <FaLaptopCode className="icon code" aria-hidden="true" />
-            <span>Coding</span>
-          </li>
-          <li className="about-item">
-            <FaBook className="icon book" aria-hidden="true" />
-            <span>Reading</span>
-          </li>
-          <li className="about-item">
-            <FaGamepad className="icon game" aria-hidden="true" />
-            <span>Gaming</span>
-          </li>
-          <li className="about-item">
-            <FaHiking className="icon hike" aria-hidden="true" />
-            <span>Hiking</span>
-          </li>
+          {highlights.map(({ label, Icon, className }) => (
+            <li key={label} className="about-item">
+              <Icon className={`icon ${className}`} aria-hidden="true" />
+              <span>{label}</span>
+            </li>
+          ))}
         </ul>
       </div>
 
-      <a href="#skills" className="scroll-down" aria-label="Scroll to Skills section">
+      <a href="#projects" className="scroll-down" aria-label="Scroll to Projects section">
         <FaChevronDown className="scroll-icon" aria-hidden="true" />
       </a>
     </section>

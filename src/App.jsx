@@ -11,8 +11,8 @@ function App() {
       <main>
         <Intro />
         <About />
-        <Skills />
         <Projects />
+        <Skills />
         <Contact />
       </main>
       <Footer />

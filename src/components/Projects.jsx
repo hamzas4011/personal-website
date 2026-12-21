@@ -48,7 +48,7 @@ export function Projects() {
         </a>
       </div>
 
-      <a href="#contact" className="scroll-down" aria-label="Scroll to Contact section">
+      <a href="#skills" className="scroll-down" aria-label="Scroll to Skills section">
         <FaChevronDown className="scroll-icon" aria-hidden="true" />
       </a>
     </section>

@@ -50,6 +50,7 @@
   font-size: 1rem;
   color: #555;
   text-align: center;
+  max-width: 130px;
 }
 
 .icon {
@@ -61,10 +62,10 @@
   transform: scale(1.2);
 }
 
-.code { color: #ff7700; }  
-.book { color: #20c997; }  
-.game { color: #9b59b6; }  
-.hike { color: #228B22; }  
+.degree { color: #1e3c72; }
+.azure { color: #0078d4; }
+.access { color: #0077b6; }
+.ai { color: #d97757; }
 
 .scroll-down {
   display: flex;

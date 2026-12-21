@@ -59,7 +59,7 @@ const Skills = () => {
         </div>
       </div>
 
-      <a href="#projects" className="scroll-down" aria-label="Scroll to Projects section">
+      <a href="#contact" className="scroll-down" aria-label="Scroll to Contact section">
         <FaChevronDown className="scroll-icon" aria-hidden="true" />
       </a>
     </section>
