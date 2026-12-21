@@ -7,7 +7,7 @@ export function Intro() {
       <div className="intro-content">
         <img src={profilePicture} alt="Hamza Simsek" className="profile-pic" width="150" height="150" />
         <h1>Hi, I&apos;m Hamza Simsek <span aria-hidden="true">👋</span></h1>
-        <p className="intro-subtitle">Full-Stack Developer · .NET, React &amp; AI</p>
+        <p className="intro-subtitle">Full-Stack Developer | .NET, React &amp; AI</p>
         <p>Building inclusive and user-friendly web applications.</p>
         <nav className="intro-buttons" aria-label="Main">
           <a href="#about" className="intro-button intro-primary-btn">About</a>
