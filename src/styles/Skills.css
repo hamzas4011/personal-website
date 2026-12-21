@@ -90,16 +90,29 @@
 
 @media (max-width: 768px) {
   .skills-box { width: 95%; }
-  .skills-categories { grid-template-columns: 1fr; gap: 30px; }
+  .skills-categories { grid-template-columns: 1fr; gap: 28px; }
   .skills h2 { font-size: 2.2rem; }
-  .skills-category h3 { font-size: 1.4rem; }
-  .skill-item { font-size: 1.1rem; padding: 6px 12px; }
+  .skills-category { justify-self: stretch; }
+  .skills-category h3 {
+    font-size: 1.4rem;
+    margin: 0 0 12px;
+    padding: 0 0 8px;
+    border-bottom: 1px solid #e3e8f0;
+  }
+  .skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 12px;
+  }
+  .skill-item { padding: 6px 0; }
+  .skill-icon { flex-shrink: 0; }
 }
 
 @media (max-width: 480px) {
   .skills { padding: 50px 15px; }
   .skills-box { width: 100%; padding: 24px; }
   .skills h2 { font-size: 2rem; }
-  .skills-category h3 { font-size: 1.3rem; }
-  .skill-item { font-size: 1rem; padding: 5px 10px; }
+  .skills-category h3 { font-size: 1.25rem; }
+  .skill-item { font-size: 1rem; gap: 8px; }
+  .skill-icon { font-size: 1.6rem; }
 }
