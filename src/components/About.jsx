@@ -20,9 +20,10 @@ export function About() {
           accessible and easy to use.
         </p>
         <p>
-          Lately I&apos;ve focused on AI, building agents and AI-powered features into my own
-          apps. I&apos;ve also completed Glasspaper Academy&apos;s programme in cloud, AI and the
-          Microsoft stack, and earned the Azure AI Fundamentals (AI-901) certification.
+          My recent work focuses on AI. I&apos;ve built a knowledge assistant that answers
+          questions from documents (RAG, .NET and React) and a local AI agent with tool calling
+          and memory. I&apos;ve also completed Glasspaper Academy&apos;s programme in cloud, AI
+          and the Microsoft stack, and I&apos;m Azure AI Fundamentals (AI-901) certified.
         </p>
         <p>Outside of coding, I enjoy reading, gaming and hiking.</p>
         <ul className="about-icons">
