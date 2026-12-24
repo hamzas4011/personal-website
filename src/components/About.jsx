@@ -1,10 +1,10 @@
 import "../styles/About.css";
-import { FaGraduationCap, FaRobot, FaChevronDown } from "react-icons/fa";
+import { FaUniversalAccess, FaRobot, FaChevronDown } from "react-icons/fa";
 import { VscAzure } from "react-icons/vsc";
 
 const highlights = [
-  { label: "Master's, universal design", Icon: FaGraduationCap, className: "degree" },
   { label: "Azure AI Fundamentals certified", Icon: VscAzure, className: "azure" },
+  { label: "Universal design", Icon: FaUniversalAccess, className: "access" },
   { label: "AI agents & features", Icon: FaRobot, className: "ai" },
 ];
 
